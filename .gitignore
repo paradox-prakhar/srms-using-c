@@ -1,0 +1,15 @@
+# VS Code settings
+.vscode/
+
+# Data files
+*.dat
+students_export_*.txt
+
+# Build files
+*.o
+*.exe
+*.a
+
+# OS files
+.DS_Store
+Thumbs.db
